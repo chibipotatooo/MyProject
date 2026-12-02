@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+
+    
+    <html>
+      <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+        <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="screens/styles.css">
+      </head>
+      <body class="app">
+        <div class="top">
+        </div>
+        <div class="row g8" style="padding:8px 20px 0">
+          <div class="icb" data-back>
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0A3D62" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m15 5-7 7 7 7"/></svg>
+          </div>
+          <div class="card row g8" data-href="21-search-recent.html" style="flex:1;height:52px;padding:0 16px">
+            <b id="no-results-query" style="font-weight:500">Search</b>
+          </div>
+        </div>
+        <div style="text-align:center;padding:90px 40px 0">
+          <div style="width:120px;height:120px;border-radius:60px;background:rgba(20,184,196,.12);margin:0 auto 22px;display:flex;align-items:center;justify-content:center">
+            <div style="width:72px;height:72px;border-radius:36px;background:#fff;border:1px solid var(--line);display:flex;align-items:center;justify-content:center">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#0E7C8F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+            </div>
+          </div>
+          <h1 style="font-size:24px">No spots found</h1>
+          <p style="color:var(--mute);margin:8px 0 22px">Try a different name or clear your filters.</p>
+          <div class="btn" data-search-again data-href="21-search-recent.html" style="width:200px;margin:0 auto">
+
+Clear filters
+          
+          </div>
+        </div>
+        <script src="app.js"></script>
+        <script src="js/search-filter.js"></script>
+      </body>
+    </html>

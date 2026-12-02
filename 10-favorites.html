@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+
+    
+    <html>
+      <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+        <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="screens/styles.css">
+      </head>
+      <body class="app">
+        <div class="top">
+        </div>
+        <div class="row sp" style="padding:8px 20px 0">
+          <div>
+            <h1 style="font-size:28px">Saved places</h1>
+            <p id="favorites-summary" data-saved-count="summary" style="color:var(--mute)">Loading saved places...</p>
+          </div>
+          <span class="chip" data-href="27-my-trips.html">My trips</span>
+        </div>
+        <div class="row g8" style="padding:14px 20px;overflow:hidden">
+          <span class="chip on" data-saved-count="all-chip">All</span><span class="chip">Beaches</span><span class="chip">Heritage</span><span class="chip">Nature</span>
+        </div>
+        <div id="favorites-list" style="padding:0 20px">
+          <div class="card row g12" data-spot-template data-href="6-spot-details.html?id=hundred-islands-national-park" style="padding:10px;margin-bottom:10px">
+            <div class="ph " style="width:80px;height:80px;border-radius:14px;flex:none">
+            </div>
+            <div style="flex:1">
+              <h3 style="font-size:16px">Hundred Islands</h3>
+              <p class="row" style="gap:4px;font-size:12px;color:var(--mute)"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#6B7C8F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6 7-11a7 7 0 0 0-14 0c0 5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Alaminos &middot; <span data-distance-km="62">62 km</span></p>
+              <div class="row g8" style="margin-top:6px">
+                <span class="badge b-sea">Beach</span><span class="row" style="gap:3px;font-size:12px;font-weight:600"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#F5A524" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z" fill="#F5A524" stroke="#F5A524"/></svg>4.8</span>
+              </div>
+            </div>
+            <div class="icb" style="width:40px;height:40px;border-radius:12px;box-shadow:none" data-save-button>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FF6B4A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-8-5-8-11a4.5 4.5 0 0 1 8-2.5A4.5 4.5 0 0 1 20 9c0 6-8 11-8 11z" fill="#FF6B4A"/></svg>
+            </div>
+          </div>
+          <div class="card row g12" data-spot-template data-href="6-spot-details.html?id=our-lady-of-manaoag-shrine" style="padding:10px;margin-bottom:10px">
+            <div class="ph ph2" style="width:80px;height:80px;border-radius:14px;flex:none">
+            </div>
+            <div style="flex:1">
+              <h3 style="font-size:16px">Our Lady of Manaoag</h3>
+              <p class="row" style="gap:4px;font-size:12px;color:var(--mute)"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#6B7C8F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6 7-11a7 7 0 0 0-14 0c0 5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Manaoag &middot; <span data-distance-km="48">48 km</span></p>
+              <div class="row g8" style="margin-top:6px">
+                <span class="badge b-sea">Heritage</span><span class="row" style="gap:3px;font-size:12px;font-weight:600"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#F5A524" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z" fill="#F5A524" stroke="#F5A524"/></svg>4.9</span>
+              </div>
+            </div>
+            <div class="icb" style="width:40px;height:40px;border-radius:12px;box-shadow:none" data-save-button>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FF6B4A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-8-5-8-11a4.5 4.5 0 0 1 8-2.5A4.5 4.5 0 0 1 20 9c0 6-8 11-8 11z" fill="#FF6B4A"/></svg>
+            </div>
+          </div>
+          <div class="card row g12" data-spot-template data-href="6-spot-details.html?id=patar-beach" style="padding:10px;margin-bottom:10px">
+            <div class="ph " style="width:80px;height:80px;border-radius:14px;flex:none">
+            </div>
+            <div style="flex:1">
+              <h3 style="font-size:16px">Patar Beach</h3>
+              <p class="row" style="gap:4px;font-size:12px;color:var(--mute)"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#6B7C8F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6 7-11a7 7 0 0 0-14 0c0 5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Bolinao &middot; 12 km</p>
+              <div class="row g8" style="margin-top:6px">
+                <span class="badge b-sea">Beach</span><span class="row" style="gap:3px;font-size:12px;font-weight:600"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#F5A524" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z" fill="#F5A524" stroke="#F5A524"/></svg>4.7</span>
+              </div>
+            </div>
+            <div class="icb" style="width:40px;height:40px;border-radius:12px;box-shadow:none" data-save-button>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FF6B4A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-8-5-8-11a4.5 4.5 0 0 1 8-2.5A4.5 4.5 0 0 1 20 9c0 6-8 11-8 11z" fill="#FF6B4A"/></svg>
+            </div>
+          </div>
+        </div>
+        <div class="card" style="margin:6px 20px 0;padding:16px;background:linear-gradient(135deg,#FFE6DF,#FFF1DC);border-color:#FFD2C5">
+          <h3 style="font-size:17px">Turn these into a trip</h3>
+          <p style="font-size:13px;color:var(--mute);margin:2px 0 12px">We'll order the stops for the shortest route.</p>
+          <div class="btn coral" data-href="11-trip-planner.html" style="height:48px">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg>Plan a trip
+          
+          </div>
+        </div>
+        <p style="text-align:center;font-size:11px;color:var(--mute);margin-top:10px">Distances and ratings are sample data.</p>
+        <div class="nav">
+          <div class="tab" data-tab="home" data-href="2-home.html" style="color:#7C8DA0">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#7C8DA0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V21H3z"/><path d="M9 21v-7h6v7"/></svg><span>Home</span>
+          </div>
+          <div class="tab" data-tab="map" data-href="3-map.html" style="color:#7C8DA0">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#7C8DA0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/></svg><span>Map</span>
+          </div>
+          <div class="tab" data-tab="explore" data-href="9-explore.html" style="color:#7C8DA0">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#7C8DA0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg><span>Explore</span>
+          </div>
+          <div class="tab" data-tab="saved" data-href="10-favorites.html" style="color:#FF6B4A">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FF6B4A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-8-5-8-11a4.5 4.5 0 0 1 8-2.5A4.5 4.5 0 0 1 20 9c0 6-8 11-8 11z"/></svg><span>Saved</span>
+          </div>
+          <div class="tab" data-tab="profile" data-href="13-profile-settings.html" style="color:#7C8DA0">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#7C8DA0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg><span>Profile</span>
+          </div>
+        </div>
+        <script src="app.js"></script>
+        <script src="js/data.js"></script>
+        <script src="js/spots-screens.js"></script>
+      </body>
+    </html>

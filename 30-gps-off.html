@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+
+    
+    <html>
+      <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+        <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="screens/styles.css">
+      </head>
+      <body class="app">
+        <div class="top">
+        </div>
+        <div style="text-align:center;padding:90px 40px 0">
+          <div style="width:120px;height:120px;border-radius:60px;background:rgba(20,184,196,.12);margin:0 auto 22px;display:flex;align-items:center;justify-content:center">
+            <div style="width:72px;height:72px;border-radius:36px;background:#fff;border:1px solid var(--line);display:flex;align-items:center;justify-content:center">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#0E7C8F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><circle cx="12" cy="12" r="8"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg>
+            </div>
+          </div>
+          <h1 style="font-size:24px">Location is off</h1>
+          <p style="color:var(--mute);margin:8px 0 22px">Turn on location to see nearby spots and navigate to them.</p>
+          <div class="btn" data-href="18-location-permission.html" style="width:200px;margin:0 auto">
+
+Open settings
+          
+          </div>
+        </div>
+        <p data-href="2-home.html" style="text-align:center;color:var(--teal);font-weight:600;margin-top:16px">Browse without location</p>
+        <p role="button" tabindex="0" data-location-choice="simulate" style="text-align:center;color:var(--teal);font-weight:600;margin-top:12px">Simulate location</p>
+        <script src="app.js"></script>
+        <script src="js/location.js"></script>
+      </body>
+    </html>

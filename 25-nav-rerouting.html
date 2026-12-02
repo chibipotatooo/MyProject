@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+
+    
+    <html>
+      <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+        <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="screens/styles.css">
+      </head>
+      <body class="app">
+        <div class="top">
+        </div>
+        <div style="position:absolute;inset:0;background:#EFE7D6">
+          <div class="sea" style="width:110px">
+          </div>
+          <svg style="position:absolute;inset:0" class="map-illustration" viewBox="0 0 390 844" preserveAspectRatio="none"><path d="M150 0 Q170 200 150 420 T190 844" fill="none" stroke="#E5D9BE" stroke-width="22"/><path d="M0 560 L390 480 M150 300 L390 250 M250 0 L270 844" stroke="#fff" stroke-width="9" fill="none"/></svg><svg style="position:absolute;inset:0" class="map-illustration" viewBox="0 0 390 844" preserveAspectRatio="none"><path d="M200 585 L200 520 Q200 470 245 450 L320 420 L320 240" fill="none" stroke="#C9C1AE" stroke-width="10" stroke-linecap="round" stroke-dasharray="2 14"/></svg>
+        </div>
+        <div style="position:absolute;left:43.6%;top:64%;width:60px;height:60px;border-radius:30px;background:rgba(10,124,255,.22)">
+        </div>
+        <div style="position:absolute;left:48%;top:66%;width:26px;height:26px;background:#0A7CFF;border:4px solid #fff;border-radius:13px">
+        </div>
+        <div style="position:relative;margin:56px 16px 0;padding:18px;border-radius:24px;background:#FFF1D6;border:1px solid #F5D9A0" class="row g12">
+          <div style="width:44px;height:44px;border-radius:14px;background:#F5A524;display:flex;align-items:center;justify-content:center">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 1 0-2 6M20 4v7h-7"/></svg>
+          </div>
+          <div>
+            <h3 style="font-size:17px">Off route</h3>
+            <p style="font-size:13px;color:var(--mute)">Finding a new route&hellip;</p>
+          </div>
+        </div>
+        <div class="card" style="position:absolute;left:16px;right:16px;bottom:28px;padding:18px;border-radius:28px">
+          <div class="row sp">
+            <div>
+              <h2 style="font-size:22px">Recalculating</h2>
+              <p style="color:var(--mute)">Stay on the road, we'll update shortly.</p>
+            </div>
+          </div>
+          <div style="height:6px;border-radius:3px;background:#E8E1D2;margin:14px 0">
+            <div style="width:50%;height:6px;border-radius:3px;background:var(--turq)">
+            </div>
+          </div>
+          <div class="btn" data-href="8-arrival.html" style="background:#E5484D">
+
+End navigation
+          
+          </div>
+        </div>
+        <script src="app.js"></script>
+      </body>
+    </html>

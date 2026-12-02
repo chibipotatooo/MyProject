@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+
+    
+    <html>
+      <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+        <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="screens/styles.css">
+      </head>
+      <body class="app">
+        <div class="top">
+        </div>
+        <div style="position:absolute;inset:0;background:#06151F">
+        </div>
+        <div class="row sp" style="position:relative;padding:8px 20px;color:#fff">
+          <div class="icb glass" style="border-radius:22px" data-back>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0A3D62" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6 6 18"/></svg>
+          </div>
+          <b data-gallery-no-photo style="font-size:12px">No photo yet</b>
+          <div class="icb glass" style="border-radius:22px">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0A3D62" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 10.6 6.8-4M8.6 13.4l6.8 4"/></svg>
+          </div>
+        </div>
+        <div class="ph no-photo" role="img" aria-label="No photo yet" style="position:absolute;left:0;right:0;top:170px;height:420px">
+        </div>
+        <div style="position:absolute;left:20px;right:20px;top:610px;color:#fff">
+          <h2 data-gallery-spot style="font-size:22px">Patar Beach</h2>
+          <p style="opacity:.8">Spot photo and credit</p>
+        </div>
+        <p data-gallery-credit class="gallery-credit">Loading photo credit...</p>
+        <div class="row g8" data-gallery-thumbnails style="position:absolute;left:20px;right:20px;bottom:40px">
+          <div class="ph no-photo" role="img" aria-label="No photo yet" style="width:64px;height:64px;border-radius:14px;border:3px solid #fff">
+          </div>
+        </div>
+        <script src="app.js"></script>
+        <script src="js/data.js"></script>
+        <script src="js/gallery.js"></script>
+      </body>
+    </html>

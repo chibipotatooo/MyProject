@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+
+    
+    <html>
+      <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+        <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="screens/styles.css">
+      </head>
+      <body class="app">
+        <div class="top">
+        </div>
+        <div style="position:absolute;inset:0;background:rgba(7,30,51,.55)">
+        </div>
+        <div style="position:absolute;left:44px;right:44px;top:300px;background:#fff;border-radius:24px;text-align:center;padding:24px 20px 0;overflow:hidden">
+          <div style="width:56px;height:56px;border-radius:28px;background:#DDF4F6;margin:0 auto 12px;display:flex;align-items:center;justify-content:center">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0E7C8F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6 7-11a7 7 0 0 0-14 0c0 5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+          </div>
+          <h3 style="font-size:18px">Allow Panggala to use your location?</h3>
+          <p style="font-size:13px;color:var(--mute);margin:8px 0 20px">We use it to show nearby spots and guide you along the route.</p>
+          <div role="button" tabindex="0" data-location-choice="allow" style="border-top:1px solid var(--line);height:48px;line-height:48px;font-weight:600;color:#0E7C8F">
+
+Allow while using app
+          
+          </div>
+          <div role="button" tabindex="0" data-location-choice="once" style="border-top:1px solid var(--line);height:48px;line-height:48px;font-weight:600;color:#0E7C8F">
+
+Allow once
+          
+          </div>
+          <div role="button" tabindex="0" data-location-choice="denied" style="border-top:1px solid var(--line);height:48px;line-height:48px;color:var(--mute)">
+
+Don't allow
+          
+          </div>
+          <div role="button" tabindex="0" data-location-choice="simulate" style="border-top:1px solid var(--line);height:48px;line-height:48px;font-weight:600;color:#0E7C8F">
+
+Simulate location
+
+          </div>
+        </div>
+        <script src="app.js"></script>
+        <script src="js/location.js"></script>
+      </body>
+    </html>

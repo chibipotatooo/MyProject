@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+
+    
+    <html>
+      <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+        <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="screens/styles.css">
+      </head>
+      <body class="app">
+        <div class="top">
+        </div>
+        <div style="margin:8px 20px 0;padding:22px 20px;border-radius:28px;background:linear-gradient(135deg,#0A3D62,#0E7C8F);color:#fff">
+          <div class="row g12">
+            <div class="o" style="width:64px;height:64px;border-radius:32px;background:linear-gradient(135deg,#FF6B4A,#FF9A5A);display:flex;align-items:center;justify-content:center;font-size:26px;border:3px solid rgba(255,255,255,.4)">
+
+<span data-profile-initial>J</span>
+            
+            </div>
+            <div>
+              <h2 data-profile-name style="font-size:21px">John William Ripa</h2>
+              <p data-profile-summary style="font-size:13px;opacity:.85">Beaches &amp; nature &middot; Pangasinan</p>
+            </div>
+            <div class="icb" data-href="32-edit-profile.html" style="margin-left:auto;width:40px;height:40px;background:rgba(255,255,255,.18);border-color:rgba(255,255,255,.3);box-shadow:none">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h4L19 9l-4-4L4 16z"/></svg>
+            </div>
+          </div>
+          <div class="row" style="margin-top:18px;padding-top:14px;border-top:1px solid rgba(255,255,255,.18);text-align:center">
+            <div style="flex:1">
+              <h3 data-saved-count="number" style="font-size:20px">—</h3>
+              <p data-i18n="profile.saved" style="font-size:12px;opacity:.8">Saved</p>
+            </div>
+            <div style="flex:1">
+              <h3 data-profile-trip-count style="font-size:20px">—</h3>
+              <p data-i18n="profile.trips" style="font-size:12px;opacity:.8">Trips</p>
+            </div>
+            <div style="flex:1">
+              <h3 style="font-size:20px">5</h3>
+              <p data-i18n="profile.visited" style="font-size:12px;opacity:.8">Visited</p>
+            </div>
+          </div>
+        </div>
+        <p data-i18n="profile.preferences" style="font-size:12px;font-weight:600;color:var(--mute);margin:18px 24px 8px;letter-spacing:.06em">PREFERENCES</p>
+        <div class="card" style="margin:0 20px">
+          <div class="row g12" style="padding:12px 16px;min-height:60px">
+            <div style="width:40px;height:40px;border-radius:12px;background:#EAF0F6;display:flex;align-items:center;justify-content:center">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0A3D62" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14A8 8 0 0 1 10 4a8 8 0 1 0 10 10z"/></svg>
+            </div>
+            <b data-i18n="profile.darkMode" style="flex:1">Dark mode</b>
+            <div data-dark-toggle role="switch" tabindex="0" aria-checked="true" aria-label="Dark mode" data-i18n-aria-label="profile.darkMode" style="width:48px;height:28px;border-radius:14px;background:#14B8C4;position:relative;cursor:pointer">
+              <i style="position:absolute;left:23px;top:3px;width:22px;height:22px;border-radius:11px;background:#fff;transition:left .15s"></i>
+            </div>
+          </div>
+          <div style="border-top:1px solid var(--line);margin:0 16px">
+          </div>
+          <div class="row g12" data-href="33-language-units.html" style="padding:12px 16px;min-height:60px">
+            <div style="width:40px;height:40px;border-radius:12px;background:#DDF4F6;display:flex;align-items:center;justify-content:center">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0E7C8F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m3 17 14-14 4 4L7 21z"/><path d="m9 9 2 2M12 6l2 2M6 12l2 2"/></svg>
+            </div>
+            <b data-i18n="profile.units" style="flex:1">Units</b><span data-preference-unit style="color:var(--mute);font-size:13px">Kilometers</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#9AA8B6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg>
+          </div>
+          <div style="border-top:1px solid var(--line);margin:0 16px">
+          </div>
+          <div class="row g12" data-href="33-language-units.html" style="padding:12px 16px;min-height:60px">
+            <div style="width:40px;height:40px;border-radius:12px;background:#FFE6DF;display:flex;align-items:center;justify-content:center">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#D4492B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg>
+            </div>
+            <b data-i18n="profile.language" style="flex:1">Language</b><span data-preference-language style="color:var(--mute);font-size:13px">English</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#9AA8B6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg>
+          </div>
+        </div>
+        <p data-i18n="profile.travelEssentials" style="font-size:12px;font-weight:600;color:var(--mute);margin:18px 24px 8px;letter-spacing:.06em">TRAVEL ESSENTIALS</p>
+        <div class="card" style="margin:0 20px">
+          <div class="row g12" data-href="15-emergency-contacts.html" style="padding:12px 16px;min-height:60px">
+            <div style="width:40px;height:40px;border-radius:12px;background:#FFE6DF;display:flex;align-items:center;justify-content:center">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#D4492B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h4l2 5-2.5 1.5a11 11 0 0 0 5 5L16 12l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 4 5a2 2 0 0 1 2-2z"/></svg>
+            </div>
+            <b data-i18n="profile.emergencyContacts" style="flex:1">Emergency contacts</b><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#9AA8B6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg>
+          </div>
+          <div style="border-top:1px solid var(--line);margin:0 16px">
+          </div>
+          <div class="row g12" data-href="14-weather-tips.html" style="padding:12px 16px;min-height:60px">
+            <div style="width:40px;height:40px;border-radius:12px;background:#FFF1D6;display:flex;align-items:center;justify-content:center">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#B8861F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5 19 19M5 19l1.5-1.5M17.5 6.5 19 5"/></svg>
+            </div>
+            <b data-i18n="profile.weatherTips" style="flex:1">Weather &amp; travel tips</b><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#9AA8B6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg>
+          </div>
+          <div style="border-top:1px solid var(--line);margin:0 16px">
+          </div>
+          <div class="row g12" data-href="35-help-about.html" style="padding:12px 16px;min-height:60px">
+            <div style="width:40px;height:40px;border-radius:12px;background:#EAF0F6;display:flex;align-items:center;justify-content:center">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#6B7C8F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7h.01"/></svg>
+            </div>
+            <b data-i18n="profile.helpAbout" style="flex:1">Help &amp; about</b><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#9AA8B6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg>
+          </div>
+        </div>
+        <p style="text-align:center;font-size:11px;color:var(--mute);margin-top:14px">Panggala v1.0 &middot; Visited count is sample data</p>
+        <div class="nav">
+          <div class="tab" data-tab="home" data-href="2-home.html" style="color:#7C8DA0">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#7C8DA0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V21H3z"/><path d="M9 21v-7h6v7"/></svg><span>Home</span>
+          </div>
+          <div class="tab" data-tab="map" data-href="3-map.html" style="color:#7C8DA0">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#7C8DA0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/></svg><span>Map</span>
+          </div>
+          <div class="tab" data-tab="explore" data-href="9-explore.html" style="color:#7C8DA0">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#7C8DA0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg><span>Explore</span>
+          </div>
+          <div class="tab" data-tab="saved" data-href="10-favorites.html" style="color:#7C8DA0">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#7C8DA0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-8-5-8-11a4.5 4.5 0 0 1 8-2.5A4.5 4.5 0 0 1 20 9c0 6-8 11-8 11z"/></svg><span>Saved</span>
+          </div>
+          <div class="tab" data-tab="profile" data-href="13-profile-settings.html" style="color:#FF6B4A">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FF6B4A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg><span>Profile</span>
+          </div>
+        </div>
+        <script src="app.js"></script>
+        <script src="js/trips.js"></script>
+      </body>
+    </html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+
+    
+    <html>
+      <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+        <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="screens/styles.css">
+      </head>
+      <body class="app">
+        <div class="top">
+        </div>
+        <div style="position:absolute;inset:0;background:rgba(7,30,51,.5)">
+        </div>
+        <div style="position:absolute;left:0;right:0;bottom:0;background:var(--sand);border-radius:32px 32px 0 0;padding:12px 20px 32px">
+          <div style="width:40px;height:4px;border-radius:2px;background:#C9C1AE;margin:0 auto 14px">
+          </div>
+          <div class="row sp">
+            <h2 style="font-size:22px">Filters</h2>
+            <span data-reset-filters style="color:var(--teal);font-weight:600">Reset</span>
+          </div>
+          <p style="font-weight:600;margin:18px 0 8px">Category</p>
+          <div class="row g8" style="flex-wrap:wrap">
+            <span class="chip on" data-filter-category="beaches">Beaches</span><span class="chip" data-filter-category="nature">Nature</span><span class="chip" data-filter-category="heritage">Heritage</span><span class="chip" data-filter-category="food">Food</span>
+          </div>
+          <p style="font-weight:600;margin:18px 0 8px">Distance</p>
+          <div class="row sp">
+            <span style="color:var(--mute)">From Dagupan sample location</span><b data-distance-label>30 km</b>
+          </div>
+          <div data-distance-track style="height:6px;border-radius:3px;background:#E8E1D2;margin:12px 0;position:relative">
+            <div data-distance-fill style="width:35%;height:6px;border-radius:3px;background:var(--turq)">
+            </div>
+            <i data-distance-thumb style="position:absolute;left:35%;top:-9px;width:24px;height:24px;border-radius:12px;background:#fff;border:3px solid var(--turq);transform:translateX(-50%)"></i>
+            <input data-distance-range type="range" min="0" max="85" step="5" value="30" aria-label="Maximum distance from Dagupan sample location in kilometers" style="position:absolute;left:0;top:-9px;width:100%;height:24px;margin:0;opacity:0;cursor:pointer">
+          </div>
+          <p style="font-weight:600;margin:18px 0 8px">Sort by</p>
+          <div class="row g8">
+            <span class="chip on" data-filter-sort="popular">Popular</span><span class="chip" data-filter-sort="nearest">Nearest</span><span class="chip" data-filter-sort="rating">Top rated</span>
+          </div>
+          <div class="btn coral" data-apply-filters style="margin-top:26px">
+
+Show results
+          
+          </div>
+        </div>
+        <script src="app.js"></script>
+        <script src="js/data.js"></script>
+        <script src="js/search-filter.js"></script>
+      </body>
+    </html>

@@ -1,0 +1,19 @@
+{
+  "name": "panggala",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "copy:web": "node scripts/copy-web-assets.mjs",
+    "db:seed": "node scripts/generate-seed.mjs",
+    "android:sync": "npm run copy:web && cap sync android",
+    "android:apk": "npm run copy:web && cap sync android && cd android && gradlew.bat assembleDebug",
+    "android:open": "cap open android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^8.6.2",
+    "@capacitor/core": "^8.6.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.6.2"
+  }
+}

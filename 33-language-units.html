@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+
+    
+    <html>
+      <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+        <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="screens/styles.css">
+      </head>
+      <body class="app">
+        <div class="top">
+        </div>
+        <div class="row g12" style="padding:8px 20px 14px">
+          <div class="icb" data-back>
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0A3D62" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m15 5-7 7 7 7"/></svg>
+          </div>
+          <h1 data-i18n="settings.title" style="font-size:24px;flex:1">Language &amp; units</h1>
+        </div>
+        <div style="padding:0 20px">
+          <p data-i18n="settings.language" style="font-size:12px;font-weight:600;color:var(--mute);margin-bottom:8px;letter-spacing:.06em">LANGUAGE</p>
+          <div class="card row sp" data-language-option="en" tabindex="0" role="button" aria-pressed="true" style="padding:14px 16px;margin-bottom:10px;border:2px solid #14B8C4">
+            <b>English</b><svg data-language-check width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0E7C8F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg>
+          </div>
+          <div class="card row sp" data-language-option="fil" tabindex="0" role="button" aria-pressed="false" style="padding:14px 16px;margin-bottom:10px;border:1px solid #E8E1D2">
+            <b>Filipino</b><svg data-language-check hidden width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0E7C8F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg>
+          </div>
+          <div class="card row sp" data-language-option="pag" tabindex="0" role="button" aria-pressed="false" style="padding:14px 16px;margin-bottom:10px;border:1px solid #E8E1D2">
+            <b>Pangasinan</b><svg data-language-check hidden width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0E7C8F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg>
+          </div>
+          <div class="card row sp" data-language-option="ilo" tabindex="0" role="button" aria-pressed="false" style="padding:14px 16px;margin-bottom:10px;border:1px solid #E8E1D2">
+            <b>Ilocano</b><svg data-language-check hidden width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0E7C8F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg>
+          </div>
+          <p data-i18n="settings.distanceUnits" style="font-size:12px;font-weight:600;color:var(--mute);margin:18px 0 8px;letter-spacing:.06em">DISTANCE UNITS</p>
+          <div class="row g8">
+            <div class="btn" data-unit-option="km" role="button" tabindex="0" aria-pressed="true" style="flex:1;height:48px" data-i18n="units.kilometers">
+
+Kilometers
+            
+            </div>
+            <div class="card row" data-unit-option="mi" role="button" tabindex="0" aria-pressed="false" style="flex:1;height:48px;justify-content:center;font-weight:600;border-radius:16px" data-i18n="units.miles">
+
+Miles
+            
+            </div>
+          </div>
+        </div>
+        <script src="app.js"></script>
+      </body>
+    </html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+
+    
+    <html>
+      <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+        <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="screens/styles.css">
+      </head>
+      <body class="app">
+        <div class="top">
+        </div>
+        <div style="text-align:center;margin-top:36px;position:relative">
+          <div style="width:200px;height:200px;border-radius:50%;background:rgba(20,184,196,.1);margin:0 auto;display:flex;align-items:center;justify-content:center">
+            <div style="width:140px;height:140px;border-radius:50%;background:rgba(20,184,196,.2);display:flex;align-items:center;justify-content:center">
+              <div style="width:88px;height:88px;border-radius:44px;background:linear-gradient(135deg,#0E7C8F,#14B8C4);display:flex;align-items:center;justify-content:center;box-shadow:0 12px 28px rgba(14,124,143,.4)">
+                <svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg>
+              </div>
+            </div>
+          </div>
+          <h1 style="font-size:32px;margin-top:20px">You've arrived</h1>
+          <p data-arrival-spot style="color:var(--mute);margin-top:4px">Arrival details unavailable</p>
+        </div>
+        <div class="card row g12" style="margin:24px 20px 0;padding:12px">
+          <div class="ph no-photo" role="img" aria-label="No photo yet" style="width:64px;height:64px;border-radius:14px;flex:none">
+          </div>
+          <div style="flex:1">
+            <b data-arrival-spot-name>Destination</b>
+            <p style="font-size:12px;color:var(--mute)">Spot details are sample data.</p>
+          </div>
+          <span class="badge b-sea">Beach</span>
+        </div>
+        <div class="card row" style="margin:12px 20px 0;padding:16px 0;text-align:center">
+          <div style="flex:1">
+            <h2 style="font-size:22px" data-arrival-distance>—</h2>
+            <p style="font-size:12px;color:var(--mute)">Distance</p>
+          </div>
+          <div style="flex:1;border-left:1px solid var(--line);border-right:1px solid var(--line)">
+            <h2 style="font-size:22px" data-arrival-duration>—</h2>
+            <p style="font-size:12px;color:var(--mute)">Travel time</p>
+          </div>
+          <div style="flex:1">
+            <h2 style="font-size:22px" data-arrival-time>—</h2>
+            <p style="font-size:12px;color:var(--mute)">Arrived</p>
+          </div>
+        </div>
+        <p data-arrival-status style="text-align:center;font-size:11px;color:var(--mute);margin:8px 20px 0">Route details are sample data.</p>
+        <div class="card" style="margin:12px 20px 0;padding:14px 16px;text-align:center">
+          <p style="color:var(--mute);font-size:13px">Thanks for trying the simulated route.</p>
+        </div>
+        <div style="position:absolute;left:20px;right:20px;bottom:32px">
+          <div class="btn" data-href="6-spot-details.html?id=patar-beach">
+
+View spot details
+          
+          </div>
+          <div class="row g8" style="margin-top:10px">
+            <div class="card row" data-save-spot="patar-beach" style="flex:1;height:48px;justify-content:center;gap:6px;font-weight:600;border-radius:16px">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FF6B4A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-8-5-8-11a4.5 4.5 0 0 1 8-2.5A4.5 4.5 0 0 1 20 9c0 6-8 11-8 11z"/></svg>Save
+            
+            </div>
+            <div class="card row" data-href="2-home.html" style="flex:1;height:48px;justify-content:center;gap:6px;font-weight:600;border-radius:16px">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0A3D62" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V21H3z"/><path d="M9 21v-7h6v7"/></svg>Home
+            
+            </div>
+          </div>
+        </div>
+        <script src="app.js"></script>
+        <script src="js/data.js"></script>
+        <script src="js/routing.js"></script>
+      </body>
+    </html>

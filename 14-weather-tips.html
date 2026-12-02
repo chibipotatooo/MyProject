@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+
+    
+    <html>
+      <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+        <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="screens/styles.css">
+      </head>
+      <body class="app">
+        <div class="top">
+        </div>
+        <div class="row g12" style="padding:8px 20px 14px">
+          <div class="icb" data-back>
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0A3D62" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m15 5-7 7 7 7"/></svg>
+          </div>
+          <h1 style="font-size:24px">Weather &amp; tips</h1>
+        </div>
+        <div style="margin:0 20px;padding:20px;border-radius:28px;background:linear-gradient(135deg,#0E7C8F,#14B8C4);color:#fff;box-shadow:0 12px 28px rgba(14,124,143,.3)">
+          <div class="row sp">
+            <div>
+              <p style="opacity:.85" data-weather-location>Alaminos, Pangasinan</p>
+              <h1 style="font-size:52px;line-height:1.1"><span data-weather-temp>29</span>&deg;C</h1>
+              <p><span data-weather-condition>Sunny</span> &middot; feels like <span data-weather-feels>32</span>&deg;</p>
+            </div>
+            <span data-weather-current-icon><svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#FFE9B0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5 19 19M5 19l1.5-1.5M17.5 6.5 19 5"/></svg></span>
+          </div>
+          <div class="row" style="margin-top:16px;padding-top:14px;border-top:1px solid rgba(255,255,255,.25);text-align:center">
+            <div style="flex:1">
+              <b><span data-weather-humidity>68</span>%</b>
+              <p style="font-size:12px;opacity:.85">Humidity</p>
+            </div>
+            <div style="flex:1">
+              <b><span data-weather-wind data-speed-kmh="14">14 km/h</span></b>
+              <p style="font-size:12px;opacity:.85">Wind</p>
+            </div>
+            <div style="flex:1">
+              <b><span data-weather-rain>Low</span></b>
+              <p style="font-size:12px;opacity:.85">Rain chance</p>
+            </div>
+          </div>
+        </div>
+        <div class="card row" style="margin:12px 20px 0;padding:14px 8px">
+          <div style="flex:1;text-align:center">
+            <p style="font-size:12px;color:var(--mute)" data-weather-day="0">Wed</p>
+            <div style="margin:6px 0" data-weather-icon="0">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F5A524" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5 19 19M5 19l1.5-1.5M17.5 6.5 19 5"/></svg>
+            </div>
+            <b style="font-size:13px"><span data-weather-max="0">30</span>&deg;</b>
+          </div>
+          <div style="flex:1;text-align:center">
+            <p style="font-size:12px;color:var(--mute)" data-weather-day="1">Thu</p>
+            <div style="margin:6px 0" data-weather-icon="1">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F5A524" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5 19 19M5 19l1.5-1.5M17.5 6.5 19 5"/></svg>
+            </div>
+            <b style="font-size:13px"><span data-weather-max="1">30</span>&deg;</b>
+          </div>
+          <div style="flex:1;text-align:center">
+            <p style="font-size:12px;color:var(--mute)" data-weather-day="2">Fri</p>
+            <div style="margin:6px 0" data-weather-icon="2">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#6B7C8F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18a4 4 0 0 1 0-8 5 5 0 0 1 9.5-1A4.5 4.5 0 0 1 17 18z"/></svg>
+            </div>
+            <b style="font-size:13px"><span data-weather-max="2">28</span>&deg;</b>
+          </div>
+          <div style="flex:1;text-align:center">
+            <p style="font-size:12px;color:var(--mute)" data-weather-day="3">Sat</p>
+            <div style="margin:6px 0" data-weather-icon="3">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#14B8C4" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/></svg>
+            </div>
+            <b style="font-size:13px"><span data-weather-max="3">27</span>&deg;</b>
+          </div>
+          <div style="flex:1;text-align:center">
+            <p style="font-size:12px;color:var(--mute)" data-weather-day="4">Sun</p>
+            <div style="margin:6px 0" data-weather-icon="4">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F5A524" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5 19 19M5 19l1.5-1.5M17.5 6.5 19 5"/></svg>
+            </div>
+            <b style="font-size:13px"><span data-weather-max="4">29</span>&deg;</b>
+          </div>
+        </div>
+        <p data-weather-sample-label style="font-size:11px;color:var(--mute);margin:6px 24px 0">Weather values are sample data.</p>
+        <div class="h" style="margin-top:14px">
+          <h2>Travel tips</h2>
+        </div>
+        <div style="padding:0 20px" data-travel-tip-list>
+          <div class="card row g12" data-tip-template style="padding:12px 14px;margin-bottom:10px">
+            <div style="width:40px;height:40px;border-radius:12px;background:#FFF1D6;display:flex;align-items:center;justify-content:center;flex:none">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#B8861F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5 19 19M5 19l1.5-1.5M17.5 6.5 19 5"/></svg>
+            </div>
+            <div>
+              <b>Go early</b>
+              <p style="font-size:12px;color:var(--mute)">Beaches and Hundred Islands are cooler and calmer in the morning.</p>
+            </div>
+          </div>
+          <div class="card row g12" style="padding:12px 14px;margin-bottom:10px">
+            <div style="width:40px;height:40px;border-radius:12px;background:#DDF4F6;display:flex;align-items:center;justify-content:center;flex:none">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0E7C8F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 15c3 2 6-2 9 0s6 2 9 0M3 9c3 2 6-2 9 0s6 2 9 0"/></svg>
+            </div>
+            <div>
+              <b>Check sea conditions</b>
+              <p style="font-size:12px;color:var(--mute)">Island hopping boats may pause when waves are high.</p>
+            </div>
+          </div>
+          <div class="card row g12" style="padding:12px 14px;margin-bottom:10px">
+            <div style="width:40px;height:40px;border-radius:12px;background:#DDF4F6;display:flex;align-items:center;justify-content:center;flex:none">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0E7C8F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/></svg>
+            </div>
+            <div>
+              <b>Bring water and sunscreen</b>
+              <p style="font-size:12px;color:var(--mute)">Shade is limited at most beaches.</p>
+            </div>
+          </div>
+        </div>
+        <div class="h" style="margin-top:14px">
+          <h2>Transportation</h2>
+        </div>
+        <div class="verified-transport-list" data-transportation-list></div>
+        <script src="app.js"></script>
+        <script src="js/data.js"></script>
+        <script src="js/weather.js"></script>
+        <script src="js/travel-info.js"></script>
+      </body>
+    </html>

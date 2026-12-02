@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+
+    
+    <html>
+      <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+        <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="screens/styles.css">
+      </head>
+      <body class="app">
+        <div class="top">
+        </div>
+        <div class="row g12" style="padding:8px 20px 14px">
+          <div class="icb" data-back>
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0A3D62" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m15 5-7 7 7 7"/></svg>
+          </div>
+          <h1 data-i18n="notifications.title" style="font-size:24px;flex:1">Notifications</h1>
+          <span data-mark-all-read data-i18n="notifications.markAllRead" role="button" tabindex="0" style='color:var(--teal);font-weight:600;font-size:13px;cursor:pointer'>Mark all read</span>
+        </div>
+        <div style="padding:0 20px">
+          <div class="card row g12" data-notification-id="trip-reminder" role="button" tabindex="0" aria-label="Mark Trip reminder as read" style="padding:12px 14px;margin-bottom:10px;min-height:60px">
+            <div style="width:40px;height:40px;border-radius:12px;background:#DDF4F6;display:flex;align-items:center;justify-content:center;flex:none">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0E7C8F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/></svg>
+            </div>
+            <div style="flex:1">
+              <b data-i18n="notifications.tripReminder">Trip reminder</b>
+              <p data-i18n="notifications.tripReminderText" style="font-size:12px;color:var(--mute)">Your Saturday trip starts tomorrow. 3 stops planned.</p>
+            </div>
+            <i data-unread-dot aria-hidden="true" style='width:10px;height:10px;border-radius:5px;background:#FF6B4A'></i>
+          </div>
+          <div class="card row g12" data-notification-id="weather-alert" role="button" tabindex="0" aria-label="Mark Weather alert as read" style="padding:12px 14px;margin-bottom:10px;min-height:60px">
+            <div style="width:40px;height:40px;border-radius:12px;background:#FFF1D6;display:flex;align-items:center;justify-content:center;flex:none">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#B8861F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5 19 19M5 19l1.5-1.5M17.5 6.5 19 5"/></svg>
+            </div>
+            <div style="flex:1">
+              <b data-i18n="notifications.weatherAlert">Weather alert</b>
+              <p data-i18n="notifications.weatherAlertText" style="font-size:12px;color:var(--mute)">Rain expected Saturday near Alaminos (sample).</p>
+            </div>
+            <i data-unread-dot aria-hidden="true" style='width:10px;height:10px;border-radius:5px;background:#FF6B4A'></i>
+          </div>
+          <div class="card row g12" data-notification-id="new-spot" data-notification-initial-read="true" role="button" tabindex="0" aria-label="Mark New spot added as read" style="padding:12px 14px;margin-bottom:10px;min-height:60px">
+            <div style="width:40px;height:40px;border-radius:12px;background:#EAF0F6;display:flex;align-items:center;justify-content:center;flex:none">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#6B7C8F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6 7-11a7 7 0 0 0-14 0c0 5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+            </div>
+            <div style="flex:1">
+              <b data-i18n="notifications.newSpot">New spot added</b>
+              <p data-i18n="notifications.newSpotText" style="font-size:12px;color:var(--mute)">Bolinao Museum is now on the map.</p>
+            </div>
+            <i data-unread-dot hidden aria-hidden="true" style='width:10px;height:10px;border-radius:5px;background:#FF6B4A'></i>
+          </div>
+        </div>
+        <script src="app.js"></script>
+      </body>
+    </html>

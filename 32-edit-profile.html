@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+
+    
+    <html>
+      <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+        <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="screens/styles.css">
+      </head>
+      <body class="app">
+        <div class="top">
+        </div>
+        <div class="row g12" style="padding:8px 20px 14px">
+          <div class="icb" data-back>
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0A3D62" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m15 5-7 7 7 7"/></svg>
+          </div>
+          <h1 data-i18n="edit.title" style="font-size:24px;flex:1">Edit profile</h1>
+        </div>
+        <div style="text-align:center;margin-bottom:6px">
+          <div class="o" style="width:92px;height:92px;border-radius:46px;background:linear-gradient(135deg,#FF6B4A,#14B8C4);margin:0 auto;display:flex;align-items:center;justify-content:center;color:#fff;font-size:36px;position:relative">
+
+<span data-profile-initial>J</span><i style="position:absolute;right:-2px;bottom:-2px;width:32px;height:32px;border-radius:16px;background:#fff;border:1px solid var(--line);display:flex;align-items:center;justify-content:center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#0A3D62" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h4L19 9l-4-4L4 16z"/></svg></i>
+          </div>
+        </div>
+        <div style="padding:0 20px">
+          <p data-i18n="edit.fullName" style="font-size:12px;font-weight:600;color:var(--mute);margin:14px 0 6px">FULL NAME</p>
+          <div class="card row sp" style="height:52px;padding:0 16px;border-radius:16px">
+          <input data-profile-field="name" class="profile-input" type="text" value="John William Ripa" required aria-label="Full name" data-i18n-aria-label="edit.fullName" style="width:100%;height:100%;border:0;background:transparent;font:inherit;color:inherit;outline:none">
+          </div>
+          <p data-i18n="edit.hometown" style="font-size:12px;font-weight:600;color:var(--mute);margin:14px 0 6px">HOMETOWN</p>
+          <div class="card row sp" style="height:52px;padding:0 16px;border-radius:16px">
+          <input data-profile-field="hometown" class="profile-input" type="text" value="Pangasinan" required aria-label="Hometown" data-i18n-aria-label="edit.hometown" style="width:100%;height:100%;border:0;background:transparent;font:inherit;color:inherit;outline:none">
+          </div>
+          <p data-i18n="edit.travelStyle" style="font-size:12px;font-weight:600;color:var(--mute);margin:14px 0 6px">TRAVEL STYLE</p>
+          <div class="card row sp" style="height:52px;padding:0 16px;border-radius:16px">
+          <input data-profile-field="travelStyle" class="profile-input" type="text" value="Beaches &amp; nature" required aria-label="Travel style" data-i18n-aria-label="edit.travelStyle" style="width:100%;height:100%;border:0;background:transparent;font:inherit;color:inherit;outline:none">
+          </div>
+        </div>
+        <div style="position:absolute;left:20px;right:20px;bottom:36px">
+          <div class="btn" data-profile-save role="button" tabindex="0" data-i18n="edit.save">
+
+Save changes
+          
+          </div>
+        </div>
+        <script src="app.js"></script>
+      </body>
+    </html>

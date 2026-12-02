@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+
+    
+    <html>
+      <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+        <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="screens/styles.css">
+      </head>
+      <body class="app">
+        <div class="top">
+        </div>
+        <div class="row g8" style="padding:8px 20px 14px">
+          <div class="icb" data-back>
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0A3D62" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m15 5-7 7 7 7"/></svg>
+          </div>
+          <div class="card row g8" style="flex:1;height:52px;padding:0 16px;border-color:var(--turq)">
+            <input id="spot-search" data-search-input type="search" placeholder="Search spots..." autocomplete="off" aria-label="Search spots" style="flex:1;min-width:0;border:0;background:transparent;outline:none;font:inherit;color:var(--navy)">
+          </div>
+        </div>
+        <div style="padding:0 20px">
+          <div class="row sp" style="margin-bottom:8px">
+            <h3 style="font-size:17px">Recent</h3>
+            <span data-clear-searches style="color:var(--teal);font-weight:600;font-size:13px">Clear</span>
+          </div>
+          <div id="recent-search-list">
+          <div class="card row g12" data-recent-template style="padding:12px 14px;margin-bottom:10px;min-height:60px">
+            <div style="width:40px;height:40px;border-radius:12px;background:#EAF0F6;display:flex;align-items:center;justify-content:center;flex:none">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#6B7C8F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            </div>
+            <div style="flex:1">
+              <b>Sample search</b>
+              <p style="font-size:12px;color:var(--mute)">Recent search</p>
+            </div>
+            <svg data-remove-recent width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#9AA8B6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6 6 18"/></svg>
+          </div>
+          <div class="card row g12" data-recent-template style="padding:12px 14px;margin-bottom:10px;min-height:60px">
+            <div style="width:40px;height:40px;border-radius:12px;background:#EAF0F6;display:flex;align-items:center;justify-content:center;flex:none">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#6B7C8F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            </div>
+            <div style="flex:1">
+              <b>Sample search</b>
+              <p style="font-size:12px;color:var(--mute)">Recent search</p>
+            </div>
+            <svg data-remove-recent width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#9AA8B6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6 6 18"/></svg>
+          </div>
+          </div>
+          <h3 style="font-size:17px;margin:16px 0 8px">Popular searches</h3>
+          <div class="row g8" style="flex-wrap:wrap">
+            <span class="chip" data-popular-search data-search-term="Hundred Islands">Hundred Islands</span><span class="chip" data-popular-search data-search-term="Bolinao Falls">Bolinao Falls</span><span class="chip" data-popular-search data-search-term="Puto Calasiao">Puto Calasiao</span><span class="chip" data-popular-search data-search-term="Dasol Salt Beds">Dasol Salt Beds</span><span class="chip" data-popular-search data-search-term="Baguio">Baguio</span>
+          </div>
+        </div>
+        <script src="app.js"></script>
+        <script src="js/search-filter.js"></script>
+      </body>
+    </html>
